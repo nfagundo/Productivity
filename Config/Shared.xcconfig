@@ -1,0 +1,15 @@
+// Defaults that build for the simulator and this Mac with no developer account.
+// To run on an iPhone or turn on iCloud sync, copy Local.xcconfig.example to
+// Local.xcconfig (gitignored) and fill it in.
+APP_BUNDLE_ID = com.example.Productivity
+SYNC_ENABLED = NO
+CLOUD_CONTAINER = iCloud.$(APP_BUNDLE_ID)
+CODE_SIGN_STYLE = Automatic
+CODE_SIGN_IDENTITY[sdk=macosx*] = -
+
+SYNC_ENTITLEMENTS_IOS_NO =
+SYNC_ENTITLEMENTS_IOS_YES = Config/Sync-iOS.entitlements
+SYNC_ENTITLEMENTS_MAC_NO =
+SYNC_ENTITLEMENTS_MAC_YES = Config/Sync-macOS.entitlements
+
+#include? "Local.xcconfig"
